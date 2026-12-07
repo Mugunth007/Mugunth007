@@ -233,15 +233,6 @@ I'm particularly interested in contributing to projects involving:
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mugunth007&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </p>
 
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mugunth007&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
 ---
 
 ## 🎯 Beyond Engineering
