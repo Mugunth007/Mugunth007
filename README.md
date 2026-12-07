@@ -214,24 +214,39 @@ I'm particularly interested in contributing to projects involving:
 ---
 
 
-## 📊 GitHub Analytics
+## 🔥 Streak Stats
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Mugunth007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=Mugunth007&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Mugunth007&theme=algolia" alt="mugunth007" />
 </p>
 
-<p align="center">
-  <img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mugunth007&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" />
-</p>
+## 📊 Github Stats (Expand to View)
 
----
+<details>
+  <summary><b>💻 GitHub Profile Stats</b></summary>
+  <br/>
+  <p align="center">
+    <a href="https://github.com/Mugunth007">
+      <img align="center" src="https://github-readme-stats.vercel.app/api?username=Mugunth007&show_icons=true&locale=en&theme=algolia" alt="Mugunth007" height="192px"/>
+    </a>
+  </p>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mugunth007&show_icons=true&locale=en&layout=compact&theme=algolia" alt="Mugunth007" height="192px"/>
+  </p>
+  <br/>
+  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+</details>
 
-## 📈 Contribution Activity
+<details>
+  <summary><b>⚡ Recent GitHub Activity</b></summary>
+  <br/>
+  <a href="https://github.com/Mugunth007">
+    <img alt="Mugunth's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Mugunth007&custom_title=Mugunth%20Contribution%20Graph&theme=react-dark" />
+  </a>
+  <br/>
+</details>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mugunth007&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
+<br/>
 
 ---
 
