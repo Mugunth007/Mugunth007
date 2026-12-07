@@ -1,146 +1,276 @@
-<h1 align="center">Hi , I'm Mugunth <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+
+<h1 align="center">Hey 👋, I'm Mugunth Perumal</h1>
+
+<h3 align="center">
+Software Engineer @ Dell Technologies | AI Systems Engineer | Indie Builder
+</h3>
+
 <p align="center">
- <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?pause=500&center=true&width=500&height=50&font=georgia&lines=Data+Scientist;React+Developer;Data+Analyst;Project+Management;Frontend+Enginner"></a>
-</p>
-<hr/>
-<h4 align="center">I am a Aspiring Data Scientist and React Developer.pursuing B.Tech. CSE in Vellore Institute of Technology. I like to Code, Design, Innovate and Experiment. I am an enthusiastic and a social person who loves to take up new challenges and learn new skills. I love meeting new people, exchanging ideas and spreading knowledge and positivity.</h4>
-<br>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=Mugunth007&label=Mugunth's%20Profile%20Views%20&color=dc143c&style=plastic" alt="mugunth007" /> </p>
-
-## 🔥 Streak Stats
-
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Mugunth007&theme=algolia" alt="mugunth007" /></p>
-
-## 🛠️ My Skills
-
-### 👉 Programming languages
-
-<p align="left"> 
-  &emsp; 
-  <a href="https://www.cprogramming.com/" target="_blank"> 
-    <img alt="C" src="https://img.shields.io/badge/C%20-%232370ED.svg?logo=c&logoColor=white">
-  </a> 
-  &emsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank"> 
-    <img alt="C++" src="https://img.shields.io/badge/C++%20-%2300599C.svg?logo=c%2B%2B&logoColor=white">
-  </a> 
-  &emsp;
-  <a href="https://www.java.com" target="_blank"> 
-    <img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?logo=java&logoColor=white">
+  <a href="https://github.com/Mugunth007">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Building+Intelligent+Systems;AI+Agents+%26+Agentic+Workflows;Edge+AI+%26+LLM+Optimization;Full+Stack+Engineering;Open+Source+Contributor;From+Ideas+to+Production" alt="Typing SVG" />
   </a>
-  &emsp;
-   <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mugunth-perumal/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  &emsp;
-  <a href="https://www.php.net/">
-    <img alt="PHP" src="https://img.shields.io/badge/PHP-%23777BB4.svg?logo=php&logoColor=white"/>
+  <a href="mailto:mugunthking491@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-&emsp; 
-</p>
-
-### 👉 Frontend Development
-
-<p align="left"> 
-  &emsp; 
-  <a href="https://www.w3.org/html/" target="_blank"> 
-   <img alt="HTML" src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?logo=html5&logoColor=white">
-  </a>   
-  &emsp;
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white">
-  </a> 
-   &emsp;
-  <a href="https://getbootstrap.com" target="_blank"> 
-    <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white"/>
+  <a href="https://github.com/Mugunth007">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-&emsp; 
+  <img src="https://komarev.com/ghpvc/?username=Mugunth007&style=for-the-badge&color=blue" alt="Profile Views" />
 </p>
 
-### 👉 Databases & Cloud Hosting
+---
 
-<p align="left">
-  &emsp;
-    <a href="https://www.mysql.com/"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white"></a>
-  &emsp;
-    <a href="https://www.github.com"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?style=flat&logo=github&logoColor=white"></a>
-  &emsp;
-    <a href="https://www.heroku.com/"><img alt="Heroku" src="https://img.shields.io/badge/Heroku%20-%23430098.svg?logo=heroku&logoColor=white"></a>  
-  &emsp;
-    <a href="https://firebase.google.com/"><img alt="Firebase" src ="https://img.shields.io/badge/Firebase-ffca28?style=flate&logo=firebase&logoColor=black"></a>
- &emsp; 
-</p>
+## 👨‍💻 About Me
 
-<!--
-### 👉 Frameworks
-<p align="left">
+I'm a Software Engineer at **Dell Technologies**, building at the
+intersection of Artificial Intelligence, Software Engineering,
+and Intelligent Automation.
 
-&emsp;&ensp;![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white)
-&emsp;&ensp;![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white)
-&emsp;&ensp;![SpringBoot](https://img.shields.io/badge/Spring%20Boot-6DB33F.svg?style=flat&logo=Spring-Boot&logoColor=white)
-</p>
--->
+My interests span the entire AI stack — from understanding model
+architectures and optimizing inference to building autonomous agents
+and deploying production-ready applications.
 
-### 👉 Software & Tools
+I enjoy solving complex engineering problems, contributing to open
+source, participating in hackathons, and turning ambitious ideas
+into working products.
+
+- 💼 Software Engineer at Dell Technologies
+- 🎓 Computer Science graduate from Vellore Institute of Technology
+- 🧠 Working on AI systems and resource-constrained Edge AI
+- ⚡ Exploring LLM optimization, quantization and knowledge distillation
+- 🤖 Building autonomous AI agents and intelligent developer tools
+- 🏗️ Interested in distributed systems and data engineering
+- 🌍 Open-source contributor and hackathon builder
+- 🚀 Passionate about startups, product engineering and zero-to-one building
+
+> Build things that matter. Understand them from first principles.
+
+---
+
+## 🔬 Current Engineering Focus
+
+| Domain | Areas of Interest |
+|---|---|
+| AI Engineering | LLMs, reasoning systems, multimodal AI |
+| Agentic AI | Autonomous agents, tool calling, orchestration |
+| Edge AI | On-device inference, resource-constrained deployment |
+| Model Optimization | Quantization, knowledge distillation, inference efficiency |
+| Data Engineering | ETL, streaming pipelines, data architecture |
+| Systems Engineering | Distributed systems, scalability, performance |
+| Developer Infrastructure | CI/CD automation, observability, autonomous debugging |
+| Product Engineering | Zero-to-one development, rapid prototyping |
+
+---
+
+## 🚀 Featured Projects
+
+### 🔧 Veritas-Otari
+
+**Autonomous Zero-Trust Vulnerability Airlock & Deterministic Reproduction Studio**
+
+An AI-powered security and developer infrastructure platform designed
+to identify vulnerabilities, reproduce failures in isolated environments,
+and generate verified code fixes.
+
+- Zero-trust processing of repository issues and pull requests
+- Deterministic bug reproduction
+- AI-powered vulnerability analysis
+- Verified patch generation
+
+[GitHub Repository](https://github.com/Mugunth007/veritas-otari) ·
+[Live Application](https://veritas-otari.vercel.app)
+
+---
+
+### ⚡ Autonomous CI/CD Repair Agent
+
+**Never debug a broken build at 2 AM again.**
+
+An autonomous engineering agent that investigates CI/CD failures,
+reproduces issues in isolated environments, generates targeted fixes,
+and opens verified pull requests.
+
+`AI Agents` `CI/CD` `Sandboxing` `Developer Infrastructure`
+
+---
+
+### ⚖️ NyayaLens
+
+**AI-powered legal due diligence for Indian land titles.**
+
+An intelligent document analysis system designed to process complex
+property records, reconstruct ownership chains, identify potential
+legal risks and generate structured title search reports.
+
+`Multimodal AI` `Document Intelligence` `Gemini` `LegalTech`
+
+---
+
+### 🛡️ WarRoom Twin
+
+**Autonomous AI-powered incident response cockpit.**
+
+An intelligent SRE system that correlates cloud telemetry, application
+logs, deployment revisions and repository changes to investigate
+production incidents and propose test-verified fixes.
+
+`Google Cloud` `Observability` `AI Agents` `Incident Response`
+
+---
+
+## 🛠️ Technology Stack
+
+### Programming Languages
 
 <p>
-  &emsp;
-    <a href="#"><img alt="Adobe" src="https://img.shields.io/badge/Adobe%20-%23FF0000.svg?logo=adobe&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Colab" src="https://img.shields.io/badge/Colab-00b56a.svg?logo=google-colab&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Codepen" src="https://img.shields.io/badge/Codepen-000000.svg?logo=codepen&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?logo=git&logoColor=white"></a>
-&emsp;
-    <a href="#"><img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=flate&logo=markdown&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"></a>
-  &emsp;
-    <a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter%20-%23F37626.svg?logo=Jupyter&logoColor=white"></a>
- &emsp; 
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,java" />
 </p>
 
-<br/>
+### AI, Machine Learning & LLM Engineering
 
-## 📊 Github Stats (Expand to View)
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
 
-<details> 
-  <summary><b>💻 GitHub Profile Stats</b></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/Mugunth007"><img align="center" src="https://github-readme-stats.vercel.app/api?username=Mugunth007&show_icons=true&locale=en&theme=algolia" alt="Mugunth007" height="192px"/></a>
-	</p>
-	<p  align="center">
-	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mugunth007&show_icons=true&locale=en&layout=compact&theme=algolia" alt="Mugunth007" height="192px"/>
-	</p>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-  </p>
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/llama.cpp-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM_Quantization-6A5ACD?style=flat-square" />
+  <img src="https://img.shields.io/badge/Knowledge_Distillation-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_Agents-000000?style=flat-square" />
+</p>
 
-<details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
-  <br/>
-   <a href="https://github.com/Mugunth007"><img alt="Candida's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Mugunth007&custom_title=Mugunth%20Contribution%20Graph&theme=react-dark" /></a>
-  <br/>
+### Full Stack Development
 
-</details>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,html,css,tailwind" />
+</p>
 
-<br/>
+### Databases & Data Engineering
 
-## 🙋‍♀️ Let's Connect
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/ETL-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data_Pipelines-4285F4?style=flat-square" />
+</p>
+
+### Cloud, DevOps & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,linux,vercel" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,bash" />
+</p>
+
+---
+
+## 🧪 Research & Experimentation
+
+Currently exploring:
+
+- Efficient inference on low-resource CPUs
+- Quantization-aware training and distillation
+- Small language models for domain-specific reasoning
+- Transformer architectures and attention optimization
+- Autonomous multi-agent systems
+- Real-time data processing and distributed architectures
+- AI-powered software engineering
+
+My goal is to understand not just how to use technology,
+but how to engineer it from first principles.
+
+---
+
+## 🌍 Open Source
+
+I believe the best way to understand a system is to read its source,
+break it, improve it, and contribute back.
+
+I'm particularly interested in contributing to projects involving:
+
+- AI agent frameworks
+- Voice AI infrastructure
+- LLM inference engines
+- Developer tooling
+- Distributed systems
+- Machine learning infrastructure
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mugunth-perumal/"><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a>
-	<a href="mailto:mugunthking491@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" alt="Gmail"/></a>
-	<a href="https://github.com/Mugunth007"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/mugunth-perumal/"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
-	<a href="https://www.linkedin.com/in/mugunth-perumal/"><img src="https://img.icons8.com/bubbles/50/000000/facebook-new.png" alt="Facebook"/></a>
-	<a href="https://www.linkedin.com/in/mugunth-perumal/"><img src="https://img.icons8.com/bubbles/50/000000/instagram.png" alt="Instagram"/></a>
-	<a href="https://www.linkedin.com/in/mugunth-perumal/"><img src="https://img.icons8.com/bubbles/50/000000/youtube.png" alt="Youtube"/></a>
-	
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mugunth007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mugunth007&theme=tokyonight&hide_border=true" />
 </p>
 
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mugunth007&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mugunth007&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+## 🎯 Beyond Engineering
+
+When I'm not building software, you'll probably find me:
+
+- 🏆 Competing in hackathons
+- 📚 Learning something ridiculously complicated
+- 🏃 Running or working out
+- 🏊 Swimming
+- 🏸 Playing badminton
+- 🎹 Exploring music and piano
+- 🏴‍☠️ Watching One Piece
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with ambitious engineers,
+researchers, startup founders and people building meaningful technology.
+
+Open to conversations around AI infrastructure, engineering
+opportunities, open-source collaboration and innovative startup ideas.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mugunth-perumal/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:mugunthking491@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+Understand deeply. Build relentlessly. Never stop learning.
+</h3>
+
+<p align="center">
+  <i>Dreams don't have deadlines, but execution does.</i>
+</p>
