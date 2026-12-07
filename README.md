@@ -222,28 +222,26 @@ I'm particularly interested in contributing to projects involving:
 
 ## 📊 Github Stats (Expand to View)
 
-<details>
+<details> 
   <summary><b>💻 GitHub Profile Stats</b></summary>
   <br/>
   <p align="center">
-    <a href="https://github.com/Mugunth007">
-      <img align="center" src="https://github-readme-stats.vercel.app/api?username=Mugunth007&show_icons=true&locale=en&theme=algolia" alt="Mugunth007" height="192px"/>
-    </a>
-  </p>
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mugunth007&show_icons=true&locale=en&layout=compact&theme=algolia" alt="Mugunth007" height="192px"/>
-  </p>
+    <a href="https://github.com/Mugunth007"><img align="center" src="https://github-readme-stats.vercel.app/api?username=Mugunth007&show_icons=true&locale=en&theme=algolia" alt="Mugunth007" height="192px"/></a>
+	</p>
+	<p  align="center">
+	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mugunth007&show_icons=true&locale=en&layout=compact&theme=algolia" alt="Mugunth007" height="192px"/>
+	</p>
   <br/>
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+  </p>
 </details>
 
 <details>
   <summary><b>⚡ Recent GitHub Activity</b></summary>
   <br/>
-  <a href="https://github.com/Mugunth007">
-    <img alt="Mugunth's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Mugunth007&custom_title=Mugunth%20Contribution%20Graph&theme=react-dark" />
-  </a>
+   <a href="https://github.com/Mugunth007"><img alt="Candida's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Mugunth007&custom_title=Mugunth%20Contribution%20Graph&theme=react-dark" /></a>
   <br/>
+
 </details>
 
 <br/>
