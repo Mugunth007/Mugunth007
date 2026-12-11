@@ -215,13 +215,30 @@ I'm particularly interested in contributing to projects involving:
 
 ## 🔥 Streak & Contributions
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mugunth007&theme=algolia&hide_border=true" alt="GitHub Streak" />
-</p>
+### 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/Mugunth007" alt="GitHub contribution chart" width="90%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./contribution-assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./contribution-assets/github-snake.svg" />
+    <img src="./contribution-assets/github-snake.svg" alt="GitHub contribution snake" width="100%" />
+  </picture>
 </p>
+
+### 🧊 3D Contribution Calendar
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" />
+  </picture>
+</p>
+
+### ⚡ Recent GitHub Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 ---
 
