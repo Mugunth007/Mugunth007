@@ -238,11 +238,11 @@ I'm particularly interested in contributing to projects involving:
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1604](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1604) in [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software)
-2. 💪 Opened PR [#810](https://github.com/ChazY11/medradar/pull/810) in [ChazY11/medradar](https://github.com/ChazY11/medradar)
-3. 💪 Opened PR [#494](https://github.com/guardana/guardana/pull/494) in [guardana/guardana](https://github.com/guardana/guardana)
-4. 💪 Opened PR [#2821](https://github.com/Tavotto/Tavotto/pull/2821) in [Tavotto/Tavotto](https://github.com/Tavotto/Tavotto)
-5. 🎉 Merged PR [#62](https://github.com/Aaqibhafeezkhan/DeHTML/pull/62) in [Aaqibhafeezkhan/DeHTML](https://github.com/Aaqibhafeezkhan/DeHTML)
+1. 🗣 Commented on [#494](https://github.com/guardana/guardana/pull/494#issuecomment-7672240720) in [guardana/guardana](https://github.com/guardana/guardana)
+2. 🗣 Commented on [#6850](https://github.com/aws-amplify/amplify-ui/pull/6850#issuecomment-7672223950) in [aws-amplify/amplify-ui](https://github.com/aws-amplify/amplify-ui)
+3. 🗣 Commented on [#6643](https://github.com/vshulcz/deja-vu/pull/6643#issuecomment-7672210055) in [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+4. 🎉 Merged PR [#63](https://github.com/Aaqibhafeezkhan/DeHTML/pull/63) in [Aaqibhafeezkhan/DeHTML](https://github.com/Aaqibhafeezkhan/DeHTML)
+5. 🗣 Commented on [#6277](https://github.com/restatedev/restate/pull/6277#issuecomment-7667906548) in [restatedev/restate](https://github.com/restatedev/restate)
 <!--END_SECTION:activity-->
 
 ---
