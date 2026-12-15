@@ -238,11 +238,11 @@ I'm particularly interested in contributing to projects involving:
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1209](https://github.com/naomiaro/waveform-playlist/pull/1209) in [naomiaro/waveform-playlist](https://github.com/naomiaro/waveform-playlist)
-2. 🎉 Merged PR [#797](https://github.com/wuisabel-gif/MemWhale/pull/797) in [wuisabel-gif/MemWhale](https://github.com/wuisabel-gif/MemWhale)
-3. 🎉 Merged PR [#796](https://github.com/wuisabel-gif/MemWhale/pull/796) in [wuisabel-gif/MemWhale](https://github.com/wuisabel-gif/MemWhale)
-4. 🗣 Commented on [#494](https://github.com/guardana/guardana/pull/494#issuecomment-7672240720) in [guardana/guardana](https://github.com/guardana/guardana)
-5. 🗣 Commented on [#6850](https://github.com/aws-amplify/amplify-ui/pull/6850#issuecomment-7672223950) in [aws-amplify/amplify-ui](https://github.com/aws-amplify/amplify-ui)
+1. 🎉 Merged PR [#11](https://github.com/accesslibre/trana-website/pull/11) in [accesslibre/trana-website](https://github.com/accesslibre/trana-website)
+2. 🎉 Merged PR [#4354](https://github.com/FootprintAI/Containarium/pull/4354) in [FootprintAI/Containarium](https://github.com/FootprintAI/Containarium)
+3. 💪 Opened PR [#1695](https://github.com/hydra-db/selfgraph/pull/1695) in [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph)
+4. 💪 Opened PR [#1246](https://github.com/naomiaro/waveform-playlist/pull/1246) in [naomiaro/waveform-playlist](https://github.com/naomiaro/waveform-playlist)
+5. 💪 Opened PR [#5640](https://github.com/linagora/cozy-stack/pull/5640) in [linagora/cozy-stack](https://github.com/linagora/cozy-stack)
 <!--END_SECTION:activity-->
 
 ---
