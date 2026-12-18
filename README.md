@@ -238,11 +238,11 @@ I'm particularly interested in contributing to projects involving:
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1246](https://github.com/naomiaro/waveform-playlist/pull/1246) in [naomiaro/waveform-playlist](https://github.com/naomiaro/waveform-playlist)
-2. 🎉 Merged PR [#1245](https://github.com/naomiaro/waveform-playlist/pull/1245) in [naomiaro/waveform-playlist](https://github.com/naomiaro/waveform-playlist)
-3. 🎉 Merged PR [#791](https://github.com/jonhanke-nam/PsyNeuView/pull/791) in [jonhanke-nam/PsyNeuView](https://github.com/jonhanke-nam/PsyNeuView)
-4. 🎉 Merged PR [#19](https://github.com/aniketatgithub/compactionguard/pull/19) in [aniketatgithub/compactionguard](https://github.com/aniketatgithub/compactionguard)
-5. 💪 Opened PR [#2847](https://github.com/GatherPress/gatherpress/pull/2847) in [GatherPress/gatherpress](https://github.com/GatherPress/gatherpress)
+1. 🎉 Merged PR [#61589](https://github.com/fleetdm/fleet/pull/61589) in [fleetdm/fleet](https://github.com/fleetdm/fleet)
+2. 🎉 Merged PR [#551](https://github.com/Jeffallan/claude-skills/pull/551) in [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
+3. 🎉 Merged PR [#552](https://github.com/Jeffallan/claude-skills/pull/552) in [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
+4. 🎉 Merged PR [#51](https://github.com/Foxy9795/packready/pull/51) in [Foxy9795/packready](https://github.com/Foxy9795/packready)
+5. 🎉 Merged PR [#330](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/330) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
 <!--END_SECTION:activity-->
 
 ---
