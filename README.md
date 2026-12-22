@@ -238,7 +238,7 @@ I'm particularly interested in contributing to projects involving:
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#184](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/184) in [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex)
+1. 🎉 Merged PR [#184](https://github.com/saksham10arora-dotcom/ecx/pull/184) in [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx)
 2. 🎉 Merged PR [#61589](https://github.com/fleetdm/fleet/pull/61589) in [fleetdm/fleet](https://github.com/fleetdm/fleet)
 3. 🎉 Merged PR [#551](https://github.com/Jeffallan/claude-skills/pull/551) in [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
 4. 🎉 Merged PR [#552](https://github.com/Jeffallan/claude-skills/pull/552) in [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
